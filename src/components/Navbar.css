@@ -1,0 +1,41 @@
+.n{
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg, #f0f0f0, #e0e0e0); 
+  padding: 12px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+.n-logo {
+  font-weight: bold;
+  font-size: 1.4em;
+  margin-right: 15px;
+  color: #333;
+  transition: color 0.3s ease; 
+}
+.n-logo:hover {
+  color: #0077cc;
+}
+.n-search {
+  flex: 1;
+  margin-right: 20px;
+  padding: 8px 12px;
+  border: 1px solid #bbb;
+  border-radius: 20px;  
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+.n-search:focus {
+  box-shadow: 0 0 6px rgba(0, 119, 204, 0.4); 
+  border-color: #0077cc;
+}
+.n-link {
+  margin-right: 15px;
+  font-weight: bold;
+  color: #555;
+  cursor: pointer;
+  transition: transform 0.2s, color 0.3s ease; 
+}
+.n-link:hover {
+  color: #1a70ea;
+  transform: scale(1.05);
+}

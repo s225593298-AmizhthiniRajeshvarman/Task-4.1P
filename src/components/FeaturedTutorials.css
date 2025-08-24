@@ -1,0 +1,90 @@
+.t-section {
+  margin: 40px 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.t-title {
+  text-align: center;
+  font-weight: bold;
+  font: size 15px;;
+  margin-bottom: 20px;
+}
+.t-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+  flex-wrap: wrap;  
+}
+.t-card {
+  width: 220px;
+  text-align: left;
+  padding: 15px;
+  border-radius: 12px;
+  background: #fdfdfd; 
+  box-shadow:4px 10px rgba(0,0,0,0.1);   
+}
+.t-card:hover { 
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+.t-placeholder {
+  width: 100%;
+  height: 120px;
+  border: 2px solid #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  background: #fff;
+  border-radius:8px;
+  margin-bottom:10px;
+  overflow: hidden;
+}
+.t-title {
+  font-weight:bold;
+  margin:8px;
+}
+.t-subtitle {
+  font-size: 0.9em;
+  margin-bottom: 4px;
+  color: #666;
+}
+.t-description {
+  color: gray;
+  margin-bottom: 8px;
+  font-size: 0.9em;
+  line-height: 1.4; 
+} 
+.t-divider {
+  border-top: 1px;
+  margin: 8px;
+} 
+.t-footer {
+  display: flex;
+  align-items: center;
+}
+.t-rating {
+  color: rgb(247, 215, 34);
+  font-weight: bold;
+  font-size: 20px;
+}
+.t-username {
+  font-weight: bold;
+  margin-left: 10px;
+  color: #333;
+} 
+.t-button-container {
+  text-align: center;
+  margin-top: 20px;
+}
+.t-button {
+  background:linear-gradient(90deg,#a4a2a2,#bbb); 
+  border:none;
+  border-radius:20px;
+  padding:10px 35px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight:bold;
+  cursor:pointer; 
+}
+.t-button:hover{
+  background:linear-gradient(90deg, #3731eb, #e4e3e3);
+}
